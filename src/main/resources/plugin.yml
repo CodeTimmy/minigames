@@ -1,0 +1,5 @@
+name: Minigames Plugin
+version: 0.0.1
+main: io.github.codetimmy.minigames.Minigames
+api-version: '1.21'
+author: CodeTimmy
